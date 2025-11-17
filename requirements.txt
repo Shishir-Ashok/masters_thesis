@@ -1,0 +1,8 @@
+torch
+pillow
+pandas
+seaborn
+jupyter
+torchcam
+matplotlib
+scikit-learn

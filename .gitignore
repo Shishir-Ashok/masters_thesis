@@ -1,0 +1,28 @@
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Ignore outputs and metadata if using nbstripout or similar tools
+# (uncomment if you use such a tool)
+# *-checkpoint.ipynb
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+env/
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore RMarkdown and related files
+*.Rhistory
+*.RData
+*.Rmd
